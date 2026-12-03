@@ -205,11 +205,7 @@ The plugin collects, sends and stores nothing. Its [privacy policy](docs/PLUGIN-
 
 A developer on Reddit ran only the one time check above, with no install, before submitting. The audit surfaced weaknesses they had not caught. They fixed them, and the app went through on the first attempt.
 
-<div align="center">
 
-<img src="assets/first-try-approval.png" alt="Reddit thread in which a developer reports that after running the one time check and fixing what it found, their app was approved on the first attempt" width="640" />
-
-</div>
 
 > It noticed some weaknesses in my submission that I was able to fix. [...] My app was approved on first try!
 
@@ -219,11 +215,6 @@ An item that cannot be verified is surfaced rather than assumed clean. A missed 
 
 A second developer shared their App Store Connect approval mail in a community chat and thanked the playbook by name. The sender's name is removed. The message is in German.
 
-<div align="center">
-
-<img src="assets/app-store-approval-thanks.png" alt="Chat message showing an App Store Connect mail that says the app Aura Text to Speech Reader has been approved for distribution, followed by a German message thanking Mirza Iqbal for the compliance repo" width="420" />
-
-</div>
 
 > I just got the mail from the Apple Store that my app is "finally" approved! [...] Thanks for your compliance repo.
 
